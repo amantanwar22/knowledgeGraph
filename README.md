@@ -82,8 +82,9 @@ d) Cleaning the model output
 
 Large language models often return results inside:
 
-```json
+(```json
 { ... }
+)
 
 This is not valid JSON for Python so we remove:
 
